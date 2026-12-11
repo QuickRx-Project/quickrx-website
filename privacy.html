@@ -27,7 +27,7 @@
     <ul>
       <li>QuickRx runs on the computer in your shop. Your shop's records are saved on that computer.</li>
       <li>We do not receive your bills, stock, patient or doctor records.</li>
-      <li>If you turn on cloud backup, an encrypted copy goes to your own Google Drive or OneDrive account. We cannot read it and we do not receive it.</li>
+      <li>Your backups belong to you, not to us. We do not manage them and we will never have access to them. They are always encrypted, so nobody but you can read them.</li>
       <li>We receive a small set of details about the shop's owner and the computer, to give and check your licence.</li>
       <li>We do not sell information and we do not use it for advertising.</li>
     </ul>
@@ -45,31 +45,10 @@
     </ul>
     <p>We use these to issue and check the licence, to help you recover the admin password, to move your licence to a new computer, and to contact you about your licence or support. When you write to support, we also receive what you send us.</p>
 
-    <h2 id="google-drive-onedrive">4. Google Drive and OneDrive (cloud backup)</h2>
-    <p>Cloud backup is off until you turn it on and sign in to your own Google or Microsoft account in your browser. QuickRx never sees your Google or Microsoft password.</p>
-
-    <h3>What QuickRx asks for</h3>
-    <ul>
-      <li>Google Drive: permission to see, create, change and delete only the files that QuickRx itself creates (the <code>drive.file</code> permission).</li>
-      <li>OneDrive: permission to use only its own application folder (<code>Files.ReadWrite.AppFolder</code>), and to stay signed in.</li>
-      <li>Your account's email address, shown on the Backups screen so you know which account is connected.</li>
-    </ul>
-
-    <h3>What QuickRx does with it</h3>
-    <ul>
-      <li>It writes encrypted backup files of your shop's data into a folder named "QuickRx Backups" in your drive.</li>
-      <li>It reads those files back to check a backup or to restore your shop.</li>
-      <li>It deletes old backup files that are past the keep time you set.</li>
-    </ul>
-
-    <h3>What QuickRx does not do</h3>
-    <ul>
-      <li>It cannot see, read, change or delete any other file in your drive.</li>
-      <li>It does not read your emails, contacts, calendar or photos.</li>
-      <li>It does not send your backup files, your drive's contents, or your sign-in to us or to anyone else. The sign-in is saved only on your computer, locked to that computer.</li>
-      <li>It does not use your Google or Microsoft data for advertising, and does not use it to train AI models.</li>
-    </ul>
-    <p>Backups are encrypted on your computer with a key made from your passphrase, before they are uploaded. Without your passphrase or your recovery key, nobody can read them: not Google, not Microsoft, not us. If you lose both, we cannot recover the backup for you.</p>
+    <h2 id="google-drive-onedrive">4. Backups, Google Drive and OneDrive</h2>
+    <p>Your backups belong to you, not to us. We do not manage your backups and we will never have access to them. They are always encrypted, so nobody but you, the pharmacist, can read them.</p>
+    <p>If you choose to connect your own Google Drive or OneDrive account, QuickRx stores your backup only in that account. It asks only for permission to work with the files it creates itself (the <code>drive.file</code> permission on Google Drive, and <code>Files.ReadWrite.AppFolder</code> on OneDrive), and reads your account's email address to show you which account is connected. You sign in to your account in your browser, and QuickRx never sees your Google or Microsoft password.</p>
+    <p>QuickRx cannot see any other file in your drive, and it does not read your emails, contacts, calendar or photos. Your Google or Microsoft data is not sent to us or to anyone else, is not used for advertising and is not used to train AI models.</p>
     <p>QuickRx's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
     <h2 id="remove-access">5. How to stop or remove access</h2>
@@ -87,7 +66,7 @@
     <p>We keep licence and registration details while your licence is active and for three years after, for our accounts and legal duties. You can ask us to correct or delete your details at any time. Deleting them may end the licence.</p>
 
     <h2 id="security">8. Security</h2>
-    <p>QuickRx talks to our licence server and to Google and Microsoft over encrypted connections. Backups are encrypted before upload. No system is perfectly safe; please keep your passphrase and recovery key in a safe place.</p>
+    <p>QuickRx talks to our licence server and to Google and Microsoft over encrypted connections. No system is perfectly safe, so please keep your computer and your accounts secure.</p>
 
     <h2 id="your-rights">9. Your choices and rights</h2>
     <p>You can ask what details we hold about you, and ask us to correct or delete them, by writing to <a href="mailto:support@dreamzorbit.com">support@dreamzorbit.com</a>. We follow the data protection law of India that applies to us.</p>
